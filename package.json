@@ -1,0 +1,13 @@
+{
+  "name": "bruno-portfolio",
+  "version": "1.0.0",
+  "description": "Bruno the Golden Retriever's Portfolio Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["portfolio", "dog", "golden-retriever", "bruno"],
+  "author": "Bruno's Family",
+  "license": "MIT"
+}
